@@ -1,0 +1,5 @@
+---
+triple:          'arm64-apple-darwin'
+binary-path:     '/Users/devyanshbhardwaj/Documents/DAA_Timetable_Project/dev'
+relocations:     []
+...
