@@ -1,0 +1,14 @@
+# Compiled executables
+main
+gui
+dev
+timetable
+*.o
+
+# macOS files
+.DS_Store
+*.dSYM/
+
+# Temporary files
+*.tmp
+*.log
